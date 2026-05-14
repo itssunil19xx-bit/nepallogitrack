@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+env.bak/
+venv.bak/
+.python-version
+
+# Django
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+static_collected/
+.django_static
+
+# Database 
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+celerybeat-schedule.db
+celerybeat.db
+*.pid
+
+# Redis (local dump files)
+dump.rdb
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+.project
+.pydevproject
+
+# Uploaded media 
+media/
+uploads/
+
+# Static files after collectstatic
+static_collected/
+staticfiles/
+
+# Logs
+logs/
+*.log
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.vscode/
+.coverage.*
+coverage.xml
+*.cover
+
+# Docker 
+*.pid
+docker-compose.override.yml
+.dockerignore
+
+# Virtual environment 
+venv/
+env/
+
+# Jupyter notebooks (if ever used)
+.ipynb_checkpoints/
+*.ipynb
+
+# Debug toolbar / profiling
+*.prof
+
+# Backend
+backend/__pycache__/
+backend/*.log
+backend/media/
+backend/staticfiles/
+backend/.env
+
+# Frontend (if you add later)
+node_modules/
+dist/
+build/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
