@@ -17,7 +17,7 @@ urlpatterns = [
     
     # API Endpoints
     path('api/auth/', include('accounts.urls')),
-#     path('api/shipments/', include('shipments.urls')),
+    path('api/shipments/', include('shipments.urls')),
 #     path('api/quotes/', include('quotes.urls')),
 #     path('api/invoices/', include('invoices.urls')),
 #     path('api/notifications/', include('notifications.urls')),
