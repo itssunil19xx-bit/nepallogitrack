@@ -42,6 +42,12 @@ INSTALLED_APPS = [
     'analytics',
 ]
 
+UNFOLD = {
+    'SITE_TITILE': 'NepalLogiTrack Admin',
+    'SITE_HEADER': 'NepalLogiTracK',
+
+}
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'whitenoise.middleware.WhiteNoiseMiddleware',
