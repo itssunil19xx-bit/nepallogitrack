@@ -9,6 +9,6 @@ router = DefaultRouter()
 router.register(r'requests', QuoteRequestViewSet, basename='quote-request')
 router.register(r'', QuoteViewSet, basename='quote')
 
-urlpatterns = [
-    path('', include(router.urls)),
-]
+# urlpatterns = [
+#     path('', include(router.urls)),
+# ]
